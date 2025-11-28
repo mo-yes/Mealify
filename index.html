@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mealify - Delicious Food</title>
+  <!--favicon-->
+  <link rel="icon" href="images/favicon.png">
+  <!--google font-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
+  <!--font awesome-->
+  <link rel="stylesheet" href="css/all.min.css">
+  <!--main css-->
+  <link rel="stylesheet" href="css/index.css">
+  <!--dark mode css-->
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <!--media query css-->
+  <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+  <!-- Start Navbar  -->
+  <nav class="navbar section-bg">
+    <div class="container">
+      <h3 class="logo"><a href="index.html">Mealify</a></h3>
+      
+      <!-- Burger Menu -->
+      <input type="checkbox" id="burgerToggle" hidden>
+      <label for="burgerToggle" class="burger-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      
+      <ul>
+        <li><a href="#home" class="home-link">Home</a></li>
+        <li><a href="#chefs" class="chef-link">Chefs</a></li>
+        <li><a href="#gallery" class="gallery-link">Gallery</a></li>
+        <li><a href="#contact" class="contact-link">Contact</a></li>
+      </ul>
+      
+      <div class="dark-mode">
+        <label for="mode">
+          <i class="fas fa-moon dark"></i>
+        </label>
+        <label for="mode">
+          <i class="fas fa-sun light"></i>
+        </label>
+        <input type="checkbox" class="mode-check" id="mode" hidden aria-hidden>
+      </div>
+    </div>
+  </nav>
+  <!--*  End Navbar  -->
+
+  <!--Start Header -->
+  <header class="home section-bg-gray" id="home">
+    <div class="container">
+      <div class="home-left">
+        <h2>Enjoy Your Healthy</h2>
+        <h2>Delicious Food</h2>
+        <p>Sed autem laudantium dolores. Voluptatem itaque ea consequatur eveniet. Eum quas beatae cumque eum
+          quaerat.
+        </p>
+        <div class="buttons">
+          <a href="#contact" class="btn btn-main">Book a table</a>
+          <a href="https://www.youtube.com/" target="_blank" class="btn btn-secondary ">
+            <div class="icon">
+              <i class="fa-solid fa-play"></i>
+            </div>
+            watch a video
+          </a>
+        </div>
+        <div class="animat">
+          <h3 class="hero-title">Enjoy Your </h3>
+          <span class="animat">Food</span>
+        </div>
+        
+
+      </div>
+      <picture class="home-right">
+        <img src="images/hero-img.png" alt="hero image">
+      </picture>
+    </div>
+
+  </header>
+  <!--End Header  -->
+
+  <!--Start Chefs-->
+  <section class="chefs section-bg" id="chefs">
+    <div class="container">
+      <div class="main-heading">
+        <h2>Chefs</h2>
+        <p>Our <span> Proffesional </span>Chefs</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <div class="inner">
+            <picture class="image">
+              <img src="images/chefs-1.jpg" alt="cheaf Walter White photo">
+            </picture>
+            <div class="text">
+              <h3>Walter White</h3>
+              <span>Master Chef</span>
+              <p>Velit aut quia fugit et et. Dolorum ea voluptate vel tempore tenetur ipsa quae aut. Ipsum
+                exercitationem
+                iure minima enim corporis et voluptate.
+              </p>
+            </div>
+            <div class="social-media">
+              <ul>
+                <li><a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                <li><a href="https://www.facebook.com/home.php" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                </li>
+                <li><a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a></li>
+                <li><a href="https://www.linkedin.com/feed/" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="inner">
+            <picture class="image">
+              <img src="images/chefs-2.jpg" alt="cheaf Sarah Jhonson photo">
+            </picture>
+            <div class="text">
+              <h3>Sarah Jhonson</h3>
+              <span>Patissier</span>
+              <p>Quo esse repellendus quia id. Est eum et accusantium pariatur fugit nihil minima suscipit corporis.
+                Voluptate sed quas reiciendis animi neque sapiente.
+              </p>
+            </div>
+            <div class="social-media">
+              <ul>
+                <li><a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                <li><a href="https://www.facebook.com/home.php" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                </li>
+                <li><a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a></li>
+                <li><a href="https://www.linkedin.com/feed/" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="inner">
+            <picture class="image">
+              <img src="images/chefs-3.jpg" alt="cheaf William Anderson photo">
+            </picture>
+            <div class="text">
+              <h3>William Anderson</h3>
+              <span>Cook</span>
+              <p>Vero omnis enim consequatur. Voluptas consectetur unde qui molestiae deserunt. Voluptates enim aut
+                architecto porro aspernatur molestiae modi.
+              </p>
+            </div>
+            <div class="social-media">
+              <ul>
+                <li><a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                <li><a href="https://www.facebook.com/home.php" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                </li>
+                <li><a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a></li>
+                <li><a href="https://www.linkedin.com/feed/" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="clr"></div>
+      </div>
+    </div>
+  </section>
+  <!--End Chefs-->
+
+  <!--Start Gallery -->
+  <section class="gallery section-bg-gray" id="gallery">
+    <div class="container">
+      <div class="main-heading">
+        <h2>Gallery</h2>
+        <p>Check <span> Our </span>Gallery</p>
+      </div>
+      <div class="gallery-photos">
+        <picture class="pizza">
+          <img src="./images/meal-1.jpg" alt="Hawaiian pizza with ham and pineapple">
+          <div class="layer">
+            <h2 class="img-heading">Pizza</h2>
+            <p>Hawaiian pizza with ham and pineapple</p>
+          </div>
+        </picture>
+        <picture class="pizza-slices">
+          <img src="./images/meal-4.jpg" alt="Levitation pizza on black background.">
+          <div class="layer">
+            <h2 class="img-heading">Levitation pizza</h2>
+            <p>Levitation pizza on black background.</p>
+          </div>
+        </picture>
+        <picture class="steak">
+          <img src="./images/meal-2.jpg" alt="Tasty beef steaks flying above cast iron grate with fire flames.">
+          <div class="layer">
+            <h2 class="img-heading">Beef steaks</h2>
+            <p>
+              Tasty beef steaks flying above cast iron grate with fire flames.
+            </p>
+          </div>
+        </picture>
+        <picture class="omelette">
+          <img src="./images/meal-7.jpg"
+            alt="Frittata or potato pie in a ceramic plate on a light culinary background. Traditional Italian delicious homemade egg dish on the kitchen table. Top view">
+          <div class="layer">
+            <h2 class="img-heading">Frittata</h2>
+            <p>Frittata or potato pie in a ceramic plate</p>
+          </div>
+        </picture>
+        <picture class="burger">
+          <img src="./images/meal-3.jpg" alt="grass fed bison hamburger with chips &amp; beer">
+          <div class="layer">
+            <h2 class="img-heading">Burger</h2>
+            <p>grass fed bison hamburger with chips &amp; beer</p>
+          </div>
+        </picture>
+        <picture class="fried">
+          <img src="./images/meal-5.jpg" alt="chicken legs">
+          <div class="layer">
+            <h2 class="img-heading">Crispy Fried Chicken</h2>
+            <p>
+              Golden brown chicken legs with a crunchy coating and juicy meat
+            </p>
+          </div>
+        </picture>
+        <picture class="kofta">
+          <img src="./images/meal-6.jpg" alt="Lyulya kebab">
+          <div class="layer">
+            <h2 class="img-heading">Lyulya kebab</h2>
+            <p>
+              Tender and juicy skewers of ground lamb or beef, flavored with
+              aromatic spices and herbs
+            </p>
+          </div>
+        </picture>
+      </div>
+
+    </div>
+  </section>
+  <!--^ end Gallery -->
+
+  <!--Start Contact  -->
+  <section class="contact section-bg" id="contact">
+    <div class="container">
+      <div class="main-heading">
+        <h2>CONTACT</h2>
+        <p>Need Help ? <span>Contact Us</span> </p>
+      </div>
+      <div class="contact-map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110506.5565846174!2d31.50917430273437!3d30.056076999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583d51bf1bd5f9%3A0xf3f36e53e96d1fd3!2sRoute!5e0!3m2!1sar!2seg!4v1720971626697!5m2!1sar!2seg"
+          width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="boxes">
+        <div class="box">
+          <div class="box-icon">
+            <i class="fa-solid fa-map"></i>
+          </div>
+          <div class="box-content">
+            <h4>Our Address</h4>
+            <p>A108 Adam Street, New York, NY 535022</p>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-icon">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <div class="box-content">
+            <h4>Email Us</h4>
+            <p><a href="mailto:contact@example.com">contact@example.com</a></p>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-icon">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <div class="box-content">
+            <h4>Call Us</h4>
+            <p><a href="tel:+1 5589 55488 55">+1 5589 55488 55</a></p>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-icon">
+            <i class="fa-solid fa-share-nodes"></i>
+          </div>
+          <div class="box-content">
+            <h4>Opening Hours</h4>
+            <p><span>Mon-Sat</span>: 11AM - 23PM; <span>Sunday</span> : Closed</p>
+          </div>
+        </div>
+      </div>
+      <div class="form section-bg">
+        <form action="">
+          <input type="text" placeholder="Your Name" name="name" class="nam">
+          <input type="email" placeholder="Your Email" name="email" class="em">
+          <input type="text" placeholder="Subject" name="subject" class="subj">
+          <textarea name="" id="" cols="30" rows="10" placeholder="Message" name="message"></textarea>
+          <button type="submit" class="btn btn-main">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <!--End contact  -->
+
+  <!--Start footer  -->
+  <section class="footer" id="footer">
+    <div class="container">
+      <div class="footer-one">
+        <div class="logo">
+          <img src="images/favicon.png" alt="favicon">
+          <h3 class="logo"><a href="index.html">Mealify </a></h3>
+        </div>
+        <div class="info">
+          <p>Mealify is a restaurant landing page that offers a delicious dining experience to its customers.</p>
+        </div>
+        <div class="social-media">
+          <h4>Social Media</h4>
+          <ul>
+            <li><a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a></li>
+            <li><a href="https://www.facebook.com/home.php" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            </li>
+            <li><a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="https://www.linkedin.com/feed/" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-two">
+        <h3>Subscribe our Newsletter
+        </h3>
+        <p>Don't miss out on our latest menu updates and exclusive offers - join our newsletter today and stay
+          up-to-date with all things Mealify!
+        </p>
+        <form action="">
+          <input type="email" name="email" required placeholder="Enter Your Email Address">
+          <button><i class="fa-solid fa-envelope"></i> Subscribe</button>
+        </form>
+        <div class="quick-links">
+          <h4>Quick Links
+          </h4>
+          <ul>
+            <li> <a href="#">menu </a></li>
+            <li><a href="#">About us </a></li>
+            <li><a href="#">tistimonial</a></li>
+            <li><a href="#">promo</a></li>
+            <li><a href="#">contact</a></li>
+            <li><a href="#">our partners</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-three">
+        <h4>Get in Touch</h4>
+        <ul>
+          <li><i class="fa-solid fa-map"></i> <span> A108 Adam Street, New York</span></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:contact@example.com">contact@example.com</a> </li>
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:+1 5589 55488 55">+1 5589 55488 55</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <!--End footer  -->
+</body>
+</html>

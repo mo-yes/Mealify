@@ -1,0 +1,326 @@
+/*& container */
+
+/* X-Small devices (portrait phones, less than 576px) */
+@media (max-width: 576px) {
+  .container {
+    max-width: 100%;
+  }
+}
+
+/* Small devices (landscape phones, less than 768px) */
+@media (max-width: 768px) {
+  .container {
+    max-width: 540px;
+  }
+}
+
+/* Medium devices (tablets, less than 992px) */
+@media (max-width: 992px) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+/* Large devices (desktops, less than 1200px) */
+@media (max-width: 1200px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+/* X-Large devices (large desktops, less than 1400px) */
+@media (max-width: 1400px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+/* XX-Large devices (larger desktops) */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1420px;
+  }
+}
+
+/* &start Header */
+
+@media (min-width: 1200px) {
+  header .container {
+    min-height: 100vh;
+  }
+}
+
+@media (max-width: 992px) {
+  header .container {
+    flex-direction: column-reverse;
+    justify-content: center;
+  }
+
+  header .home-right img {
+    width: 60%;
+  }
+
+  header .container>* {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  header .home-left {
+    margin-top: 20px;
+  }
+
+  header .home-left h2 {
+    font-size: 32px;
+  }
+
+  header .home-left h2+p {
+    margin: 10px 0;
+    line-height: 1.1;
+  }
+
+  header .btn {
+    --border-reduis: 100vh;
+    border-radius: var(--border-reduis);
+  }
+
+}
+
+@media (max-width: 576px) {
+  header .buttons {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+  }
+}
+@media (max-width: 992px) {
+  .navbar .container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /* إظهار البرجر */
+  .burger-menu {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 5px;
+    order: 2;
+  }
+
+  .burger-menu span {
+    width: 25px;
+    height: 3px;
+    border-radius: 6px;
+    background-color: var(--color-default);
+    margin: 3px 0;
+    transition: var(--animation-duration);
+  }
+
+  /* إخفاء القائمة العادية */
+  .navbar ul {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background-color: var(--color-light);
+    width: 100%;
+    text-align: center;
+    display: none;
+    gap: 0;
+    padding: 0;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 998;
+  }
+
+  /* إظهار القائمة عند تفعيل البرجر */
+  #burgerToggle:checked ~ ul {
+    display: flex;
+  }
+
+  /* تأثيرات البرجر */
+  #burgerToggle:checked ~ .burger-menu span:nth-child(1) {
+    transform: rotate(-45deg) translate(-5px, 6px);
+  }
+
+  #burgerToggle:checked ~ .burger-menu span:nth-child(2) {
+    opacity: 0;
+  }
+
+  #burgerToggle:checked ~ .burger-menu span:nth-child(3) {
+    transform: rotate(45deg) translate(-5px, -6px);
+  }
+
+  .navbar ul li {
+    width: 100%;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+  }
+
+  .navbar ul li:last-child {
+    border-bottom: none;
+  }
+
+  .navbar li a {
+    font-size: 20px;
+    display: block;
+    width: 100%;
+  }
+
+  /* إخفاء الدارك مود */
+  .navbar .dark-mode {
+    display: none !important;
+  }
+}
+/* &end Header */
+
+/*~ Start home */
+
+@media (max-width: 992px) {
+  .hero-title { font-size: 28px; }
+  .animat span{font-size: 28px;} 
+}
+@media (max-width: 576px) { 
+  .hero-title { font-size: 24px; }
+  .animat span{font-size: 24px;}
+}
+/*~ End home  */
+
+/*~ Start Chefs */
+@media (760px <=width <=1200px) {
+  .chefs .card {
+    width: 50%;
+  }
+}
+
+@media (760px > width) {
+  .chefs .card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .chefs picture::after {
+    bottom: -15px;
+  }
+}
+/*~ End Chefs */
+
+/*^ start Gallery */
+@media (max-width: 1400PX) {
+  .gallery .gallery-photos {
+    height: 1025px;
+  }
+}
+
+@media (max-width: 992pX) {
+  .gallery .gallery-photos {
+    height: 1400px;
+  }
+
+  .gallery .gallery-photos picture {
+    width: 45%;
+  }
+
+  .gallery .pizza {
+    order: 1;
+  }
+
+  .gallery .burger {
+    order: 2;
+  }
+
+  .gallery .pizza-slices {
+    order: 3;
+  }
+
+  .gallery .omelette {
+    order: 4;
+  }
+
+  .gallery .steak {
+    order: 5;
+  }
+
+  .gallery .fried {
+    order: 6;
+  }
+
+  .gallery .kofta {
+    order: 7;
+  }
+
+}
+
+@media (876px <=width <992px) {
+  .gallery .gallery-photos {
+    height: 1611px;
+  }
+}
+
+@media (max-width: 768px) {
+  .gallery .gallery-photos {
+    height: auto;
+  }
+
+  .gallery .gallery-photos picture {
+    width: 100%;
+  }
+}
+/*^ end Gallery */
+
+/*? start Conatct */
+@media screen and (max-width: 768px) {
+  .contact .boxes .box {
+    width: 100%;
+  }
+
+  .contact .form input {
+    width: 100% !important;
+  }
+
+  .contact .boxes .box .box-icon i {
+    font-size: 16px;
+  }
+}
+/*? end Conatct */
+
+/*! start footer  */
+@media (max-width: 1200PX) {
+  .footer .footer-one {
+    width: 48%;
+  }
+
+  .footer .footer-two {
+    width: 100%;
+    order: 3;
+    margin-top: 10px;
+  }
+
+  .footer .footer-three {
+    width: 48%;
+  }
+}
+
+@media (max-width: 786PX) {
+  .footer .footer-one {
+    width: 100%;
+  }
+
+  .footer .footer-two {
+    width: 100%;
+    order: 3;
+    margin-top: 10px;
+  }
+
+  .footer .footer-three {
+    width: 100%;
+  }
+}
+/*! end footer  */
